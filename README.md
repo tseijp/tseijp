@@ -1,84 +1,109 @@
-<!-- 202311231359 -->
+<div align="center">
 
-<p align="center">
-  <a href="https://404.tsei.jp/">
-    <img alt=" " height="64px" src="https://i.imgur.com/raM25u6.gif" />
-  </a>
-  <a href="https://tsei.jp/">
-    <img alt=" " height="64px" src="https://i.imgur.com/Qk3OD3R.gif" />
-  </a>
-  <a href="https://lapa.tsei.jp">
-    <img alt=" " height="64px" src="https://lapa.tsei.jp/og.jpg" />
-  </a>
-  <a href="https://tseijp.github.io/mech/">
-    <img alt=" " height="64px" src="https://i.imgur.com/zZOZQKZ.gif" />
-  </a>
-  <a href="https://plre.tsei.jp">
-    <img alt=" " height="64px" src="https://plre.tsei.jp/img/1_ui_5.gif" />
-  </a>
-  <a href="https://qala.tsei.jp">
-    <img alt=" " height="64px" src="https://qala.tsei.jp/readme.gif"/>
-  </a>
-  <a href="https://tseijp.github.io/rben">
-    <img alt=" " height="64px" src="https://i.imgur.com/lQQwQqx.gif" />
-  </a>
-  <a href="https://tseijp.github.io/sudo/">
-    <img alt=" " height="64px" src="https://i.imgur.com/H1ODA6L.gif" />
-  </a>
-  <a href="https://github.com/tseijp/glrb">
-    <img alt=" " height="64px" src="https://raw.githubusercontent.com/tseijp/glrb/main/examples/demo/demo.png"></img>
-  </a>
-  <a href="https://glre.tsei.jp">
-    <img alt=" " height="64px" src="https://user-images.githubusercontent.com/40712342/212297587-0227d536-5cef-447a-be3e-4c93dad002a2.gif"></img>
-  </a>
-  <a href="https://github.com/tseijp/mdmd">
-    <img alt=" " height="64px" src="https://res.cloudinary.com/dpimrj9cp/image/upload/c_scale,w_1000/v1588494236/MDMD.png" alt="page"/>
-  </a>
-  <a href="https://reev.tsei.jp">
-    <img alt=" " height="64px" src="https://reev.tsei.jp/img/REEV.gif"></img>
-  </a>
-  <a href="https://refr.tsei.jp">
-    <img alt=" " height="64px" src="https://refr.tsei.jp/img/REFR.gif"></img>
-  </a>
-  <a href="https://tseijp.github.io/react-mol">
-    <img alt=" " height="64px" src="https://raw.githubusercontent.com/tseijp/react-mol/master/public/rmol.mp4.gif" />
-  </a>
-  <a href="https://tseijp.github.io/use-book">
-    <img alt=" " height="64px" src="https://i.imgur.com/DzqbYHz.gif"/>
-  </a>
-  <a href="https://tseijp.github.io/use-midi">
-    <img alt=" " height="64px" src="https://i.imgur.com/VtQdK8z.gif" />
-  </a>
-  <a href="https://tsei.jp">
-    <img alt=" " height="64px" src="https://i.imgur.com/bfZYVre.gif" />
-  </a>
-  <a href="https://codesandbox.io/p/sandbox/r3f-react-spring-jotai-pieces-f5pmk">
-    <img alt=" " height="64px" src="https://i.imgur.com/2Ov68fn.gif" />
-  </a>
-  <a href="https://codesandbox.io/p/sandbox/r3f-react-spring-jotai-pipes-cw27j">
-    <img alt=" " height="64px" src="https://i.imgur.com/soxnTL7.gif" />
-  </a>
-</p>
+<a href="https://folder.glre.dev/api/auth/signin?callbackUrl=https%3A%2F%2Ffolder.glre.dev%2F#gh-light-mode-only"><img src="https://github.com/user-attachments/assets/cdb97be5-fd9b-48cd-a859-13ab416b1b74" width="242" height="52" alt="Log in and get started"></a><a href="https://folder.glre.dev/api/auth/signin?callbackUrl=https%3A%2F%2Ffolder.glre.dev%2F#gh-dark-mode-only"><img src="https://github.com/user-attachments/assets/992490d8-c994-485a-8228-f7933823e7c8" width="242" height="52" alt="Log in and get started"></a><br>
 
-<h6 align="center">data</h6>
-<h6 align="center">
-  🗼 tokyo<br/>
-  📡 uec 18<br/>
-  📝 age 22<br/>
-</h6>
+Next month's schedule or your customer list, either is fine. Log in and you can start writing right away.
 
-<h6 align="center">tech i use</h6>
-<h6 align="center">
-  <a href="https://bit.ly/3Gk3cPe"><img width="48" height="48" alt=" " src="https://api.iconify.design/logos:react.svg" /></a>
-  <a href="https://bit.ly/3Gk3cPe"><img width="48" height="48" alt=" " src="https://api.iconify.design/logos:typescript-icon.svg" /></a>
-  <a href="https://bit.ly/3Gk3cPe"><img width="48" height="48" alt=" " src="https://api.iconify.design/logos:python.svg" /></a>
-  <a href="https://bit.ly/3Gk3cPe"><img width="48" height="48" alt=" " src="https://api.iconify.design/logos:django-icon.svg" /></a>
-</h6>
+</div>
 
-<h6 align="center">more</h6>
-<h6 align="center">
-  <a href="https://bit.ly/3HuX9sk"><img width="48" height="48" alt=" " src="https://api.iconify.design/logos:codesandbox.svg" /></a>
-  <a href="https://bit.ly/3L4KUFn"><img width="48" height="48" alt=" " src="https://api.iconify.design/logos:soundcloud.svg" /></a>
-  <a href="https://bit.ly/3gBx5jL"><img width="48" height="48" alt=" " src="https://api.iconify.design/logos:discord-icon.svg" /></a>
-  <a href="https://bit.ly/3L8ePfC">‍<img width="48" height="48" alt=" " src="https://api.iconify.design/logos:google-meet.svg" /></a>
-</h6>
+<br clear="all">
+
+#### <a href="https://info.glre.dev/#when-you-dont-know-how-just-ask-in-words"><img align="left" hspace="12" width="25%" src="https://info.glre.dev/shot/folder2.webp" alt="A screen where the chat was asked to tidy up folders and replied that it will check how things are first and then tidy up"></a><sup>Chat</sup><br>When you don't know how, just ask in words
+
+<sub>Every service has a chat on its screen. Write “Tidy up my folders” or “Add a date column,” and it checks how things are now, then does the steps on screen for you. Even if you haven't decided what the table is for, tell it what you need and it will suggest fields that fit and set them up. Ask by voice, and it reads its answer aloud.</sub>
+
+
+<br clear="all">
+
+#### <a href="https://info.glre.dev/#everything-you-make-goes-into-the-same-folder"><img align="left" hspace="12" width="25%" src="https://info.glre.dev/shot/folder.webp" alt="The Folder screen, with a list of folders on the left and a list of files on the right"></a><sup>Folder</sup><br>Everything you make goes into the same folder
+
+<sub>Schedules, customer lists, and reports are all saved in one place. If you lose track of where something is, search by name or open it from your recent files. If you delete something by mistake, you can put it back from the trash. You can download your saved files all at once, anytime.</sub>
+
+<br clear="all">
+
+#### <a href="https://info.glre.dev/#make-notices-and-event-announcements-as-if-you-were-cutting-and-pasting"><img align="right" hspace="12" width="25%" src="https://info.glre.dev/shot/designer.webp" alt="The Designer screen, editing a page with a heading and a description on it"></a><sup>Designer</sup><br>Make notices and event announcements as if you were cutting and pasting
+
+<sub>Move text and photos to where you want them, and they line up along the grid. When it's done, you can print it and hand it out, or publish it as a website for people to see. You can also check how it looks on a phone before you publish.</sub>
+
+<sub>[See what Designer can do](https://info.glre.dev/service/designer)</sub>
+
+<br clear="all">
+
+#### <a href="https://info.glre.dev/#add-events-the-way-you-would-write-on-a-wall-calendar"><img align="right" hspace="12" width="25%" src="https://info.glre.dev/shot/planner.webp" alt="The Planner screen, a one-week calendar with events lined up by day and time"></a><sup>Planner</sup><br>Add events the way you would write on a wall calendar
+
+<sub>Press an open day or time to add an event, then grab it and move it to change the date. No more rewriting every time plans change until the page is covered in corrections. When the schedule is done, print it and put it up.</sub>
+
+<sub>[See what Planner can do](https://info.glre.dev/service/planner)</sub>
+
+<br clear="all">
+
+#### <a href="https://info.glre.dev/#keep-the-records-youve-been-writing-in-notebooks-one-card-each"><img align="left" hspace="12" width="25%" src="https://info.glre.dev/shot/recorder.webp" alt="The Recorder screen, with record cards lined up in a column for each status"></a><sup>Recorder</sup><br>Keep the records you've been writing in notebooks, one card each
+
+<sub>Conversations with customers, recipes, thoughts on books you've read. Each record becomes one card, lined up by progress or by type. Grab a card and move it to the next column, and its status is updated too.</sub>
+
+<sub>[See what Recorder can do](https://info.glre.dev/service/recorder)</sub>
+
+<br clear="all">
+
+#### <a href="https://info.glre.dev/#write-numbers-in-a-table-and-you-have-a-report-with-charts"><img align="left" hspace="12" width="25%" src="https://info.glre.dev/shot/reporter.webp" alt="A report slide with a table of monthly figures next to a chart"></a><sup>Reporter</sup><br>Write numbers in a table and you have a report with charts
+
+<sub>Add each month's sales or counts one row at a time, and the table and chart on the slide are redrawn on the spot. No more rebuilding the chart every month. You can put it on screen in a meeting as it is, or print it and hand it out.</sub>
+
+<sub>[See what Reporter can do](https://info.glre.dev/service/reporter)</sub>
+
+<!--
+
+<br clear="all">
+
+-->
+<!--
+
+#### <a href="https://info.glre.dev/#add-a-track-and-its-tempo-and-waveform-are-worked-out-for-you"><img align="left" hspace="12" width="25%" src="https://info.glre.dev/shot/player.webp" alt="A Player playlist with a waveform and tempo for each track"></a><sup>Player</sup><br>Add a track, and its tempo and waveform are worked out for you
+
+<sub>Upload a track and analyze it, and you get its tempo, waveform, and structure, along with separate drum, bass, and vocal sounds and marks for where to mix. Put two tracks side by side and their beats line up.</sub>
+
+<sub>[See what Player can do](https://info.glre.dev/service/player)</sub>
+
+<br clear="all">
+
+<sub>Before you start</sub>
+
+## Things people wonder about before they start
+
+### You only learn it once
+
+Every service has the same layout: folders on the left, a table that looks like graph paper on the right. Once you can use one, you can use the others the same way.
+
+### It asks before deleting
+
+A confirmation appears before a row or column is deleted. You can undo your last action.
+
+### You can put it on paper
+
+Schedules, records, reports, and notices can be printed in the paper size and orientation you choose.
+
+### Others can fill it in for you
+
+In Planner and Recorder you can publish an entry form. What people send is added as rows in the table.
+
+### You log in once
+
+You log in with your Google account. There is no new password to create. Log in once and you can get into all six services.
+
+### It opens on your phone too
+
+Files you made on your computer open on your phone as they are when you're out.
+
+<br>
+
+<div align="center">
+
+## Try moving one job you do on paper today
+
+Next month's schedule or your customer list, either is fine. Log in and you can start writing right away.
+
+<a href="https://folder.glre.dev/api/auth/signin?callbackUrl=https%3A%2F%2Ffolder.glre.dev%2F#gh-light-mode-only"><img src="https://github.com/user-attachments/assets/cdb97be5-fd9b-48cd-a859-13ab416b1b74" width="242" height="52" alt="Log in and get started"></a><a href="https://folder.glre.dev/api/auth/signin?callbackUrl=https%3A%2F%2Ffolder.glre.dev%2F#gh-dark-mode-only"><img src="https://github.com/user-attachments/assets/992490d8-c994-485a-8228-f7933823e7c8" width="242" height="52" alt="Log in and get started"></a><br>
+<sub>Free up to 1000 MB</sub>
+
+</div>
+-->
