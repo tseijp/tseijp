@@ -2,7 +2,7 @@
 
 <a href="https://folder.glre.dev/api/auth/signin?callbackUrl=https%3A%2F%2Ffolder.glre.dev%2F#gh-light-mode-only"><img src="https://github.com/user-attachments/assets/cdb97be5-fd9b-48cd-a859-13ab416b1b74" width="242" height="52" alt="Log in and get started"></a><a href="https://folder.glre.dev/api/auth/signin?callbackUrl=https%3A%2F%2Ffolder.glre.dev%2F#gh-dark-mode-only"><img src="https://github.com/user-attachments/assets/992490d8-c994-485a-8228-f7933823e7c8" width="242" height="52" alt="Log in and get started"></a><br>
 
-Next month's schedule or your customer list, either is fine. Log in and you can start writing right away.
+<img src="https://github.com/user-attachments/assets/98ec80bf-1a18-408a-8c51-138eab56338a#gh-light-mode-only" width="440" height="48" alt="Next month's schedule or your customer list, either is fine. Log in and you can start writing right away."><img src="https://github.com/user-attachments/assets/696ac659-08b0-4d9d-9eaa-4fe0d74c3b27#gh-dark-mode-only" width="440" height="48" alt="Next month's schedule or your customer list, either is fine. Log in and you can start writing right away.">
 
 </div>
 
